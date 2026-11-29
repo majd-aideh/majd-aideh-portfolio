@@ -115,7 +115,7 @@ h2,.h1{margin:0;font-family:"Playfair Display",Georgia,serif;font-weight:800;tex
     <div class="rv in">
       <svg viewBox="0 0 1000 220" role="img" id="nameSvg"><text x="500" y="160" text-anchor="middle" id="nameTxt">Majd Aideh</text></svg>
       <div class="it sub" data-en="a term of participations" data-ar="فصلٌ من المشاركات والإنجازات"></div>
-      <p class="d" style="margin-inline:auto" data-en="Nine milestones, each with its evidence. Scroll to walk through the term, tap a scene to see its photos." data-ar="تسع محطات، لكل منها أدلتها. مرّر لتتابع الفصل الدراسي، والمس أي مشهد لعرض صوره."></p>
+      <p class="d" style="margin-inline:auto" data-en="Ten milestones, each with its evidence. Scroll to walk through the term, tap a scene to see its photos." data-ar="عشر محطات، لكل منها أدلتها. مرّر لتتابع الفصل الدراسي، والمس أي مشهد لعرض صوره."></p>
     </div>
     <div class="cue"><span data-en="Scroll" data-ar="مرّر"></span><b></b></div>
   </section>
@@ -134,12 +134,13 @@ h2,.h1{margin:0;font-family:"Playfair Display",Georgia,serif;font-weight:800;tex
 const B='https://emiratesschoolsese-my.sharepoint.com/:f:/g/personal/majd_aideh_moe_sch_ae/';
 const ALL=B+'IgB6NCBwOZsvT4zO84Vk2CFCAYLsfeTbGtbTMaBHowL1qWU?e=6OLK9p';
 /* photos per milestone: filled from the evidence folders */
-const P={'cafe': ['photos/cafe-1.jpg', 'photos/cafe-3.jpg', 'photos/cafe-4.jpg', 'photos/cafe-5.jpg'], 'suhaila': [], 'uaehack': ['photos/uaehack-2.jpg', 'photos/uaehack-3.jpg', 'photos/uaehack-4.jpg', 'photos/uaehack-6.jpg', 'photos/uaehack-7.jpg', 'photos/uaehack-8.jpg'], 'nsti': ['photos/nsti-1.jpg', 'photos/nsti-2.jpg', 'photos/nsti-3.jpg', 'photos/nsti-4.jpg', 'photos/nsti-5.jpg', 'photos/nsti-6.jpg', 'photos/nsti-7.jpg', 'photos/nsti-8.jpg', 'photos/nsti-9.jpg', 'photos/nsti-10.jpg', 'photos/nsti-11.jpg'], 'scout': ['photos/scout-1.jpg'], 'stem': ['photos/stem-1.jpg'], 'takween': ['photos/takween-1.jpg', 'photos/takween-2.jpg', 'photos/takween-3.jpg'], 'young': ['photos/young-1.jpg', 'photos/young-2.jpg', 'photos/young-3.jpg', 'photos/young-4.jpg'], 'girls': []};
+const P={'judging': ['photos/judging-1.jpg', 'photos/judging-2.jpg', 'photos/judging-3.jpg', 'photos/judging-4.jpg', 'photos/judging-5.jpg', 'photos/judging-6.jpg', 'photos/judging-7.jpg', 'photos/judging-8.jpg', 'photos/judging-9.jpg'], 'cafe': ['photos/cafe-1.jpg', 'photos/cafe-3.jpg', 'photos/cafe-4.jpg', 'photos/cafe-5.jpg'], 'suhaila': [], 'uaehack': ['photos/uaehack-2.jpg', 'photos/uaehack-3.jpg', 'photos/uaehack-4.jpg', 'photos/uaehack-6.jpg', 'photos/uaehack-7.jpg', 'photos/uaehack-8.jpg'], 'nsti': ['photos/nsti-1.jpg', 'photos/nsti-2.jpg', 'photos/nsti-3.jpg', 'photos/nsti-4.jpg', 'photos/nsti-5.jpg', 'photos/nsti-6.jpg', 'photos/nsti-7.jpg', 'photos/nsti-8.jpg', 'photos/nsti-9.jpg', 'photos/nsti-10.jpg', 'photos/nsti-11.jpg'], 'scout': ['photos/scout-1.jpg'], 'stem': ['photos/stem-1.jpg'], 'takween': ['photos/takween-1.jpg', 'photos/takween-2.jpg', 'photos/takween-3.jpg'], 'young': ['photos/young-1.jpg', 'photos/young-2.jpg', 'photos/young-3.jpg', 'photos/young-4.jpg'], 'girls': []};
 const BG={suhaila:'photos/bg-suhaila.jpg',girls:'photos/bg-girls.jpg'};
 const M=[
 {id:'cafe',c:['#c2702a','#3a2410'],en:['CAFe','the first step'],ar:['CAFe','الخطوة الأولى'],den:'Where the term’s journey began: participation and evidence from CAFe.',dar:'من هنا بدأت رحلة الفصل: المشاركة وأدلتها في CAFe.',u:'IgAN1TwT-4MXRYDWfOBWA5D-AcoD_kZ7kY88T-nhnNms8Dk?e=ntMer8'},
 {id:'suhaila',c:['#2a7fc2','#10243a'],en:['Suhaila','hackathon'],ar:['هاكاثون','سهيلة'],den:'Ideas, code and teamwork at the Suhaila Hackathon.',dar:'أفكار وبرمجة وعمل جماعي في هاكاثون سهيلة.',u:'IgDeDvPs8v96S5kW306ICpYlAQRi_8Tokh-GiTRL9v9rYZw?e=EdQSs4'},
 {id:'uaehack',c:['#c23a3a','#0e3a24'],en:['UAE','hackathon'],ar:['هاكاثون','الإمارات'],den:'Taking part in the national UAE Hackathon.',dar:'المشاركة في هاكاثون الإمارات الوطني.',u:'IgDpbHUWI1Z6RKVuqJZw7pirAYalRDn2fKXXcYtncgt340o?e=Bsw58Z'},
+{id:'judging',c:['#7a3ac2','#10203a'],en:['Hackathon','judging'],ar:['تحكيم','الهاكاثون'],den:'On the judging panel: evaluating the teams’ ideas and presentations at the hackathon.',dar:'ضمن لجنة التحكيم: تقييم أفكار الفرق وعروضها في الهاكاثون.',u:'',full:'https://emiratesschoolsese-my.sharepoint.com/my?id=%2Fpersonal%2Fmajd%5Faideh%5Fmoe%5Fsch%5Fae%2FDocuments%2Fhereeee%2FMY%20TRIP%2FHackathon%20Judging'},
 {id:'nsti',c:['#6a4ac2','#102a3a'],en:['Science','& technology festival'],ar:['المهرجان الوطني','للعلوم والتكنولوجيا'],den:'Projects presented at the National Science, Technology & Innovation Festival (NSTI).',dar:'مشاريع قُدّمت في المهرجان الوطني للعلوم والتكنولوجيا والابتكار.',u:'IgBlNx2WqKcyRLnenEE8ydDuATHRozqH65ogKD_RvHlZWxE?e=r2uIll'},
 {id:'scout',c:['#5a8a2a','#2a1e10'],en:['Scout','challenge'],ar:['تحدي','كشافة الإمارات'],den:'Out in the field with the Emirates Scouts challenge.',dar:'في الميدان مع تحدي كشافة الإمارات.',u:'IgAMWWaZZu_GS6xpZ9rUwnk-AcPgHkUn5ud9cvMVNSfAxw0?e=z1dTOS'},
 {id:'stem',c:['#c2a12a','#10203a'],en:['STEM','champions'],ar:['أبطال','STEM'],den:'Competing among the STEM Champions.',dar:'المنافسة بين أبطال العلوم والتكنولوجيا والهندسة والرياضيات.',u:'IgCYYyCLhMRXT4UII0hQGqZ9AYvo1VZFAorPaWMrMA02lPU?e=UTdxF5'},
@@ -160,12 +161,12 @@ if(firstPic)end.style.backgroundImage=`url('${firstPic}')`;else end.classList.ad
 const film=document.getElementById('film');
 film.insertAdjacentHTML('beforeend',M.map((m,i)=>`<section class="scene" id="s${i+1}" data-i="${i}">
  <div class="fan">${P[m.id].slice(0,5).map((p,j)=>`<button style="background-image:url('${p}');--x:${fanPos[j][0]};--y:${fanPos[j][1]};--r:${fanPos[j][2]};transition-delay:${j*.08}s" data-m="${i}" data-p="${j}" aria-label="Photo ${j+1}"></button>`).join('')}</div>
- <div class="txt rv"><p class="k" data-en="Milestone ${i+1} of 9" data-ar="المحطة ${i+1} من 9"></p>
+ <div class="txt rv"><p class="k" data-en="Milestone ${i+1} of ${M.length}" data-ar="المحطة ${i+1} من ${M.length}"></p>
  <h2><span${m.id==='cafe'?' style="text-transform:none"':''} data-en="${m.en[0]}" data-ar="${m.ar[0]}"></span><span class="it" data-en="${m.en[1]}" data-ar="${m.ar[1]}"></span></h2>
  <p class="d" data-en="${m.den}" data-ar="${m.dar}"></p>
- <div class="acts"><a class="btn pri" href="${B+m.u}" target="_blank" rel="noopener"><span data-en="Open evidence" data-ar="عرض الأدلة"></span>${arrow}</a>
+ <div class="acts"><a class="btn pri" href="${m.full||B+m.u}" target="_blank" rel="noopener"><span data-en="Open evidence" data-ar="عرض الأدلة"></span>${arrow}</a>
  ${P[m.id].length?`<button class="btn ph-btn" data-i="${i}">${cam}<span data-en="Show photos" data-ar="عرض الصور"></span></button>`:''}</div></div>
-</section>`).join('')+`<section class="scene final" id="s10"><div class="rv">
+</section>`).join('')+`<section class="scene final" id="s${M.length+1}"><div class="rv">
  <div class="logo"><i>MA</i><span data-en="Majd Aideh" data-ar="مجد اعيده"></span></div>
  <h2 class="h1"><span data-en="Made" data-ar="صُنع"></span><span class="it" data-en="with dedication" data-ar="بشغفٍ وإصرار"></span></h2>
  <p class="d" style="margin-inline:auto" data-en="Every participation of the term, with its evidence in one folder." data-ar="جميع مشاركات الفصل الدراسي، وأدلتها في مجلد واحد."></p>
